@@ -1,1 +1,1 @@
-Welcome to the MC-Datapack-items-ids wiki!
+Welcome to MC Datapack items. Here you can see what customModelData tag is set to. So to use this you can check for items with the customModelData to see if it is the item you want. As an Example here is some dropper crafter code:``
